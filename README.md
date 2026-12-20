@@ -1,4 +1,4 @@
-# Explore document embeddings with t-SNE
+# Visualizing AI document embeddings with Chroma and t-SNE
 
 Split Markdown documents, embed the chunks with MiniLM and visualize their neighborhoods with Plotly.
 
